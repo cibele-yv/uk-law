@@ -71,3 +71,24 @@ The OGL needs attribution, so each fetched unit must record the publisher, URL a
 
 Pages to fetch (not yet read for content): nidirect `articles/fixed-penalties-motoring-offences` and `articles/speed-limits-and-penalties-breaking-them`; mygov.scot `parking-bus-lane-fine/fixed-penalty-notice` is a parking page and is probably the wrong one, so find the speeding and motoring fixed penalty page; scotcourts `taking-action/paying-a-fine/police-scotland-fixed-penalty-notices/`. The 21 vs 28 day conflict must be kept as written.
 
+
+## Content pages read (2026-11-27)
+
+Read directly from the four pages; nothing fetched into `data/` yet.
+
+**nidirect** (`articles/fixed-penalties-motoring-offences`, `articles/speed-limits-and-penalties-breaking-them`; neither page shows a date)
+- Non-endorsable fixed penalty: £30, pay within 21 days. Endorsable (e.g. speeding or no insurance caught by an officer): "between £60 and £200", 21 days, licence handed in within 7 days. Conditional offer (e.g. speeding on camera): £60, 28 days, licence sent with payment.
+- Speeding conditional offer: "£60.00 and three penalty points", plus an offender levy of £5.00 for people aged 18 and over (so £65). Not offered with nine or more valid points or if the speed is over the limit for the offer. Speed awareness course instead of points, once in three years, within set speed bands.
+- **These agree with the law now held:** Schedule 1 of the 2007 Order item 54 (£60 for any other endorsable fixed penalty offence) and item 55 (£30 for any other fixed penalty offence). The £5 levy and the 28-day conditional offer period are not in any unit held, so they rest on this page alone (guidance, not law).
+
+**Scotland**
+- Scottish Courts (`taking-action/paying-a-fine/police-scotland-fixed-penalty-notices/`): police fixed penalty notices for antisocial behaviour or road traffic offences: "you have 28 days to make payment in full or request a court hearing"; if neither, "the fine will be increased by 50% and registered for enforcement".
+- mygov.scot `police-fiscal-warning-penalty` (last updated 4 May 2018): police fixed penalty notices are on-the-spot fines for minor offences; "if you do not pay most fines within 28 days, they'll go up in value"; a court hearing can be requested within 28 days.
+- mygov.scot `parking-bus-lane-fine/fixed-penalty-notice` (last updated 7 Apr 2026): "You have 21 days to pay an FPN", but this page is only about **parking and bus lane** notices.
+
+**Corrections to the spike's findings above**
+1. **The 21 vs 28 day "conflict" is not a conflict between the two sites.** mygov.scot gives 28 days for police fixed penalty notices generally, the same as the Scottish Courts. The 21 days belongs to parking and bus lane notices only. Say which kind of notice when quoting either. The answer must still tell the person to check the notice.
+2. **mygov.scot has no page giving "£100 and 3 points" for speeding.** No Scottish plain-English page read so far states the speeding amount or points, so the Scottish speeding figure remains unsupported by any unit in this knowledge base, and the partial-coverage warning stays.
+
+**Decision for the fetcher:** nidirect (2 pages) is worth adding as `guidance` with `extent: [NI]`. For Scotland, the Scottish Courts page is worth adding (28 days, 50% increase) with `extent: [S]`, and the mygov.scot general page with a review flag for its 2018 date. The mygov.scot parking page is not road traffic law proper and is left out.
+
