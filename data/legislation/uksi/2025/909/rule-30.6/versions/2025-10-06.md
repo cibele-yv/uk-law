@@ -22,8 +22,8 @@ source:
   url: https://www.legislation.gov.uk/uksi/2025/909/rule/30.6/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-12T21:06:54Z'
-  sha256: 15c44c00c9d13db89b1ceed1c41e4b60776dd8e3b6aa8999232627fd663ddbad
+  retrieved_at: '2026-12-02T00:41:45Z'
+  sha256: a4c37b56db38e086388d8cb5cf3c09419d203640075208823a35f95ceec0e2b9
   licence: OGL-3.0
 ---
 

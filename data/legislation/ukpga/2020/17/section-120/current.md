@@ -22,8 +22,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/2020/17/section/120/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-10T21:34:33Z'
-  sha256: c82d660cf0157b98796bd096cb28b7093e291c5df7d5e3044ce1a78a3f8d8c59
+  retrieved_at: '2026-12-02T00:39:40Z'
+  sha256: 298b60b9b0433d2c3272cc082b27e67fc805f4694576c188fe3eb0b5cd17802f
   licence: OGL-3.0
 ---
 

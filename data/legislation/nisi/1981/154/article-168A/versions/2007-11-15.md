@@ -21,8 +21,8 @@ source:
   url: https://www.legislation.gov.uk/nisi/1981/154/article/168A/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-17T05:26:35Z'
-  sha256: 6608921e437b0808d812d4b3b16c70bc71f165877a1ed53f0eecf89d894ac9ec
+  retrieved_at: '2026-12-02T00:48:00Z'
+  sha256: d6883c6bc6f4e50933075c2d48bfcc2e888579e20ca8503709129ff6a8a0a1b2
   licence: OGL-3.0
 ---
 
