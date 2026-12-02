@@ -23,8 +23,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/1988/52/section/144A/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-16T17:19:21Z'
-  sha256: f7ad91045dd582bc74db0d8f11b0d3730d4996e2985db5f790a9bc961acf6cec
+  retrieved_at: '2026-12-02T00:42:39Z'
+  sha256: a2b7b8f9d97b29f04c33a9995f90423c8f9580c6d2150c14a1e733bb2a64770f
   licence: OGL-3.0
 ---
 

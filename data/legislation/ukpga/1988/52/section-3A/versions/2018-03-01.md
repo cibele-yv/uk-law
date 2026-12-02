@@ -23,8 +23,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/1988/52/section/3A/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-10T21:28:20Z'
-  sha256: dfd0cbdaa13317de0477f20de77f38defe8417edf7e94d02bb02fe1a6c22c389
+  retrieved_at: '2026-12-02T00:36:09Z'
+  sha256: 2e9ea31689ecc206eba7328f232fe9f7f0fa41498908eb7850c613614d34f0f2
   licence: OGL-3.0
 ---
 

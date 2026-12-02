@@ -21,8 +21,8 @@ source:
   url: https://www.legislation.gov.uk/nisi/1981/154/article/180B/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-17T05:26:55Z'
-  sha256: 5ff8d7a0f52c40aecbf15d0752b64fb444f7b8a04dfc9b9c2fab668d94ae4d54
+  retrieved_at: '2026-12-02T00:48:20Z'
+  sha256: 5893ec6cac3b8b0f1c9fc5c15ed9ca3298b83ac2b21f3c2665c7ed6d87411246
   licence: OGL-3.0
 ---
 
