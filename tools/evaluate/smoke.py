@@ -94,7 +94,8 @@ def figures(text: str) -> set[str]:
     # lookbehind and lookahead: "rule 29.4 points to ..." is not "4 points"
     out |= {m + " points" for m in re.findall(r"(?<![\d.])\b(\d+)\s+(?:penalty\s+)?points?\b(?!\s+to\b)", t, re.I)}
     out |= {m + " days" for m in re.findall(r"(?<![\d.])\b(\d+)\s+(?:working\s+)?days?\b", t, re.I)}
-    return {re.sub(r"£\s", "£", f) for f in out}
+    # "£5.00" and "£5" are the same amount
+    return {re.sub(r"(£\d+)\.00$", r"\1", re.sub(r"£\s", "£", f)) for f in out}
 
 
 HYPOTHETICAL = re.compile(r"(earn|earning|income of|salary of|for example|for instance|e\.g\.|say |suppose|imagine)[^.\n]{0,60}$", re.I)
@@ -104,7 +105,13 @@ def worked_example(reply: str) -> str:
     """Drop £ amounts the reply introduces as its own illustration ("someone earning £400 a week"):
     they are not claims about the law, so they need not appear in the tool results."""
     def keep(m: re.Match) -> str:
-        return " " if HYPOTHETICAL.search(reply[max(0, m.start() - 80):m.start()]) else m.group(0)
+        if HYPOTHETICAL.search(reply[max(0, m.start() - 80):m.start()]):
+            return " "
+        # the whole sentence says it is an example ("£500 a week ... (an example figure)")
+        start = max(reply.rfind(". ", 0, m.start()), reply.rfind("\n", 0, m.start())) + 1
+        ends = [i for i in (reply.find(". ", m.end()), reply.find("\n", m.end())) if i != -1]
+        sentence = reply[start:min(ends) if ends else len(reply)]
+        return " " if re.search(r"\b(example|illustrat\w*|hypothetical|that would be|would come to|works? out)\b|\bfor an? £", sentence, re.I) else m.group(0)
     return re.sub(r"£\s?\d[\d,]*(?:\.\d+)?", keep, reply)
 
 

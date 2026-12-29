@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from tools.common.areas import load_units
 from tools.common.paths import raw_dir
 from tools.common.storage import save_version, sha256
-from tools.fetch import govuk, legislation, sentencing
+from tools.fetch import devolved, govuk, legislation, sentencing
 
 # One entry per source: (module, client class). A module provides
 # handles(uri), canonical(bytes), EXT and SOURCE (publisher, format, licence).
@@ -17,6 +17,7 @@ SOURCES = [
     (legislation, legislation.LegislationClient),
     (govuk, govuk.GovukClient),
     (sentencing, sentencing.SentencingClient),
+    (devolved, devolved.DevolvedClient),
 ]
 
 
@@ -53,7 +54,10 @@ def main() -> int:
                     "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                     **module.SOURCE,
                 }
-                outcome = save_version(raw_dir(uri), res.version, res.content, module.canonical, meta, module.EXT)
+                if hasattr(module, "publisher"):  # one module, several publishers
+                    meta["publisher"] = module.publisher(uri)
+                canonical = module.canonical_for(uri) if hasattr(module, "canonical_for") else module.canonical
+                outcome = save_version(raw_dir(uri), res.version, res.content, canonical, meta, module.EXT)
                 label = "SILENT EDIT (review)" if outcome == "silent-edit" else outcome
                 print(f"{label:<12} {uri}  v{res.version}  {sha256(res.content)[:12]}  {res.title}")
                 fetched += 1

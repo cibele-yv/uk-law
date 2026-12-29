@@ -92,7 +92,7 @@ class Markdown:
         return "\n".join(lines)
 
     def table(self, e) -> str:
-        rows = [[self.inline(td).strip().replace("|", "\\|") for td in tr if td.tag in ("td", "th")] for tr in e.iter("tr")]
+        rows = [[re.sub(r"\s*\n\s*", " ", self.inline(td).strip()).replace("|", "\\|") for td in tr if td.tag in ("td", "th")] for tr in e.iter("tr")]
         rows = [r for r in rows if r]
         if not rows:
             return ""

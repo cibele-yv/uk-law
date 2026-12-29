@@ -14,7 +14,7 @@ RAW_ROOT = Path("raw")
 DATA_ROOT = Path("data")
 RAW = RAW_ROOT / "legislation"
 DATA = DATA_ROOT / "legislation"
-OWN_FOLDER = {"govuk", "sentencing"}  # sources whose ID prefix is already the folder name
+OWN_FOLDER = {"govuk", "sentencing", "nidirect", "scotcourts", "mygovscot"}  # sources whose ID prefix is already the folder name
 
 
 def _segments(uri: str) -> list[str]:

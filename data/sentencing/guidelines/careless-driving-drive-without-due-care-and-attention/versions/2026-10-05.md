@@ -110,14 +110,8 @@ For this offence the fine band given as the **starting point** also represents t
 |  | **Culpability** |  |  |
 | --- | --- | --- | --- |
 | **Harm** | **A** | **B** | **C** |
-| **Harm 1** | **Starting point**
-Band D fine | **Starting point**
-Band C fine | **Starting point**
-Band B fine |
-| **Harm 2** | **Starting point**
-Band C fine | **Starting point**
-Band B fine | **Starting point**
-Band A fine |
+| **Harm 1** | **Starting point** Band D fine | **Starting point** Band C fine | **Starting point** Band B fine |
+| **Harm 2** | **Starting point** Band C fine | **Starting point** Band B fine | **Starting point** Band A fine |
 
 #### Fines
 

@@ -2,7 +2,7 @@
 
 Verified, versioned UK law for AI retrieval. Every unit is verbatim text from an official source, with its source URL, fetch time, version dates and SHA-256 hash, so any answer can be traced back to the publisher.
 
-**Coverage: road traffic law only.** England and Wales are covered most fully (legislation, Criminal Procedure Rules, Sentencing Council guidelines, Highway Code, GOV.UK guidance). **Scotland and Northern Ireland are covered in part, from legislation only**: the offences, penalty points, disqualification, fixed penalties and court procedure on fines and appeals, but not sentencing guidance (so no usual fine amounts), court rules, or plain-English guidance. A question for either nation gets a "partial coverage" warning first, which the calling model must pass on.
+**Coverage: road traffic law only.** England and Wales are covered most fully (legislation, Criminal Procedure Rules, Sentencing Council guidelines, Highway Code, GOV.UK guidance). **Scotland and Northern Ireland are covered in part, mostly from legislation**: the offences, penalty points, disqualification, fixed penalties and court procedure on fines and appeals, plus a few plain-English pages (nidirect for Northern Ireland; Scottish Courts and mygov.scot for Scotland), but not sentencing guidance (so no usual fine amounts) or court rules. A question for either nation gets a "partial coverage" warning first, which the calling model must pass on.
 
 ## Source levels
 
@@ -14,14 +14,14 @@ Verified, versioned UK law for AI retrieval. Every unit is verbatim text from an
 
 ## Scope
 
-Only the **road traffic** area exists so far (`areas/road-traffic.yaml`, 230 units), but the design is not tied to one area or one nation: every unit records where it applies (`extent`: E, W, S, NI) and how we know (`extent_basis`: `stated` by the source, or `assumed`). Without a nation, England and Wales is assumed and the answer says so.
+Only the **road traffic** area exists so far (`areas/road-traffic.yaml`, 240 units), but the design is not tied to one area or one nation: every unit records where it applies (`extent`: E, W, S, NI) and how we know (`extent_basis`: `stated` by the source, or `assumed`). Without a nation, England and Wales is assumed and the answer says so.
 
 | Nation | Units that apply | What is there | What is missing |
 |---|---|---|---|
 | England | most of them | Everything | Topic gaps only |
 | Wales | all of England's, plus the 20 mph order | Same as England | Topic gaps only |
-| Scotland | the Great Britain Acts, plus 15 Scottish units | Offences, points, disqualification, fixed penalties, Highway Code, time limits, fines and appeals (Criminal Procedure (Scotland) Act 1995), the Scottish drink and drug drive limits | Scottish sentencing guidance, court rules, plain-English guidance |
-| Northern Ireland | 67 units from its own Orders | Offences, points, disqualification, fixed penalties, speed limits, insurance, new drivers, fines and appeals (Magistrates' Courts (Northern Ireland) Order 1981) | Sentencing guidance, court rules, a Northern Ireland Highway Code, plain-English guidance |
+| Scotland | the Great Britain Acts, plus 18 Scottish units | Offences, points, disqualification, fixed penalties, Highway Code, time limits, fines, the standard scale and appeals (Criminal Procedure (Scotland) Act 1995), the Scottish drink and drug drive limits, and two guidance pages on police fixed penalty notices (Scottish Courts; mygov.scot) | Scottish sentencing guidance, court rules, plain-English guidance on speeding amounts |
+| Northern Ireland | 74 units (72 from its own Orders, 2 nidirect pages) | Offences, points, disqualification, fixed penalties, speed limits, insurance, new drivers, fixed penalty amounts (Road Traffic (Fixed Penalty) Order (Northern Ireland) 2007), the standard scale, appeals (Magistrates' Courts (Northern Ireland) Order 1981), and two nidirect guidance pages (fixed penalties; speeding penalties) | Sentencing guidance, court rules, a Northern Ireland Highway Code |
 
 The extent fields and the nation filter keep each nation's law apart: a Northern Irish Order is never returned to a question about England, and the reverse.
 

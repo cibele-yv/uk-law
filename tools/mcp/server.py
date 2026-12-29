@@ -18,8 +18,9 @@ UK law knowledge base (England and Wales unless stated). Every result is verbati
 text from an official source with its URL and the date the version took effect:
 legislation (binding law, legislation.gov.uk), Sentencing Council guidelines (courts
 must follow them unless unjust), the Highway Code (level "code": not an offence to
-break in itself, but courts may rely on it) or GOV.UK guidance (plain-English
-explanation, not law). All under the Open Government Licence v3.
+break in itself, but courts may rely on it) or GOV.UK, nidirect, Scottish Courts or mygov.scot guidance (plain-English
+explanation, not law). All under the Open Government Licence (version 3 for
+legislation, GOV.UK and the Sentencing Council).
 
 When answering a user's legal question:
 1. Call get_evidence with the user's question (rephrase in legal terms and call
@@ -33,7 +34,7 @@ When answering a user's legal question:
    which part this knowledge base cannot answer; do not guess or fill the gap from
    memory, and for that part suggest a solicitor or Citizens Advice. Check every figure,
    time limit and amount you state against the quoted text of a returned source.
-   Where the only support is GOV.UK guidance (not law), say so.
+   Where the only support is guidance (GOV.UK, nidirect, Scottish Courts, mygov.scot: not law), say so.
    Where a person lives matters: England, Wales, Scotland and Northern Ireland differ.
    Pass `nation` when you know it; if you do not and it could change the answer, ask,
    or state that you are assuming England and Wales. Never apply England and Wales
@@ -70,7 +71,7 @@ ANSWER_CHECK = (
     "question needs, or cover only part of it, say plainly which part this knowledge base cannot answer, do "
     "not fill it from memory, and recommend a solicitor or Citizens Advice for that part. If an excerpt is cut "
     "off or a source refers to a rule that was not returned, call get_provision or search for it first, and "
-    "say so if it is still not found. If the only support is GOV.UK guidance, not law, say that."
+    "say so if it is still not found. If the only support is guidance (GOV.UK, nidirect, Scottish Courts, mygov.scot), not law, say that."
 )
 
 PARTIAL = {
@@ -78,14 +79,17 @@ PARTIAL = {
         "SCOTLAND IS ONLY PARTLY COVERED. Included: the Great Britain road traffic Acts (offences, penalty "
         "points, disqualification, fixed penalties), the Criminal Procedure (Scotland) Act 1995 provisions on "
         "time limits, fines and appeals, and the Scottish drink and drug drive limits. Not included: Scottish sentencing "
-        "guidance (so no usual fine amounts), Scottish court rules, and plain-English Scottish guidance."
+        "guidance (so no usual fine amounts), Scottish court rules, and plain-English guidance on the amount or "
+        "points for speeding or other offences. The only Scottish plain-English pages held are two on police fixed "
+        "penalty notices (time to pay and what happens if unpaid); they are guidance, not law."
     ),
     "NI": (
         "NORTHERN IRELAND IS ONLY PARTLY COVERED. Included: the Northern Ireland road traffic Orders "
         "(offences, penalty points, disqualification, fixed penalties, speed limits, insurance, new drivers) "
         "and the Magistrates' Courts (Northern Ireland) Order 1981 provisions on fines, appeals and time "
         "limits. Not included: Northern Ireland sentencing guidance (so no usual fine amounts), court rules, "
-        "a Northern Ireland Highway Code, and plain-English Northern Ireland guidance."
+        "and a Northern Ireland Highway Code. Held as plain-English guidance (not law): two nidirect pages on "
+        "motoring fixed penalties and speeding penalties."
     ),
 }
 PARTIAL_ADVICE = (

@@ -9,8 +9,9 @@ from collections.abc import Callable
 from tools.common.areas import load_units
 from tools.common.paths import raw_dir
 from tools.common.storage import raw_files
-from tools.fetch import govuk, legislation, sentencing
+from tools.fetch import devolved, govuk, legislation, sentencing
 from tools.normalise import clml, write
+from tools.normalise import devolved as devolved_parser
 from tools.normalise import govuk as govuk_parser
 from tools.normalise import sentencing as sentencing_parser
 from tools.normalise.clml import Provision
@@ -29,6 +30,8 @@ def parser_for(uri: str, known: set[str]) -> Callable[[bytes, str], Provision] |
         return lambda raw, _version: govuk_parser.parse(raw, uri, known=known)
     if sentencing.handles(uri):
         return lambda raw, version: sentencing_parser.parse(raw, uri, known=known, file_version=version)
+    if devolved.handles(uri):
+        return lambda raw, version: devolved_parser.parse(raw, uri, known=known, file_version=version)
     return None
 
 
