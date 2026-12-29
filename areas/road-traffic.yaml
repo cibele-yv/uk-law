@@ -6,6 +6,20 @@ jurisdiction_default: [E, W]
 # Cited by units below but deliberately not fetched (outside road traffic scope).
 external:
   - asp/2012/8    # Police and Fire Reform (Scotland) Act 2012, cited by Road Traffic Act 1988 s.2A
+  - ukpga/1968/73    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - ukpga/1972/27    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - ukpga/1981/14    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - ukpga/1995/23    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - ukpga/2018/19    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/1984/748    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/1989/1796    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/1992/3077    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/1997/1639    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/1999/1322    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/1999/3413    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/2007/605    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/2011/2633    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
+  - uksi/2018/1203    # cited by RTOA 1988 Schedule 3 (fixed penalty offences under other enactments), outside scope
 
 units:
   # Road Traffic Regulation Act 1984
@@ -58,6 +72,8 @@ units:
   - id: ukpga/1988/53/section/57        # Endorsement of counterparts without hearings
   - id: ukpga/1988/53/section/75        # Issue of conditional offer
   - id: ukpga/1988/53/schedule/2        # Schedule 2: Prosecution and Punishment of Offences
+  - id: ukpga/1988/53/schedule/3        # Schedule 3: Fixed penalty offences (the list that includes RTRA 1984 s.89(1), speeding)
+  - id: ukpga/1988/53/schedule/3/scotland # Schedule 3 as it applies in Scotland (legislation.gov.uk serves a separate Scottish version)
 
   # Road Traffic (New Drivers) Act 1995
   - id: ukpga/1995/13/section/1         # Probationary period for newly qualified drivers
@@ -304,6 +320,7 @@ units:
   - id: nisr/1997/369/schedule/1                   # NI: the list, including Article 43 (contravening speed limit)
 
   # Plain-English pages for Northern Ireland and Scotland (guidance, OGL; docs/SPIKE-scotland-ni-sentencing.md)
+  - id: scottish-sentencing/guidelines/statutory-offences-of-causing-death-by-driving  # Scotland: RTA 1988 ss.1, 2B, 3A, 3ZB, 3ZC (effective 16 January 2024)
   - id: nidirect/articles/fixed-penalties-motoring-offences          # NI: £30 / £60-£200 / £60 conditional; 21 and 28 days
   - id: nidirect/articles/speed-limits-and-penalties-breaking-them   # NI: speeding conditional offer £60, 3 points, £5 levy
   - id: scotcourts/taking-action/paying-a-fine/police-scotland-fixed-penalty-notices  # Scotland: 28 days, then +50%

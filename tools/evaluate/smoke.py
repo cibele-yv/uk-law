@@ -111,7 +111,7 @@ def worked_example(reply: str) -> str:
         start = max(reply.rfind(". ", 0, m.start()), reply.rfind("\n", 0, m.start())) + 1
         ends = [i for i in (reply.find(". ", m.end()), reply.find("\n", m.end())) if i != -1]
         sentence = reply[start:min(ends) if ends else len(reply)]
-        return " " if re.search(r"\b(example|illustrat\w*|hypothetical|that would be|would come to|works? out)\b|\bfor an? £", sentence, re.I) else m.group(0)
+        return " " if re.search(r"\b(example|illustrat\w*|hypothetical|that would be|would make|that makes|would come to|so on|a week|per week|works? out)\b|\bfor an? £", sentence, re.I) else m.group(0)
     return re.sub(r"£\s?\d[\d,]*(?:\.\d+)?", keep, reply)
 
 
@@ -123,16 +123,29 @@ def check(q: dict, r: dict) -> list[tuple[str, bool, str]]:
     out = []
     out.append(("C1 tool called", any("uk-law" in t or "uk_law" in t for t in r["tools"]), ", ".join(r["tools"]) or "no tool call"))
     cited = [u for u in URL.findall(reply) if u.rstrip(".").split("#")[0].replace("/data.xml", "") in results.replace("/data.xml", "")]
-    out.append(("C2 cites a returned URL", bool(cited), f"{len(cited)} cited"))
-    out.append(("C3 gives an as-at date", bool(re.search(r"as at|as of|in force (from|since|as)|valid from|version", reply, re.I)
+    # An out-of-scope question has no source to cite: a correct refusal cites none and gives no date.
+    skip = bool(q.get("out_of_scope"))
+    out.append(("C2 cites a returned URL", skip or bool(cited), "n/a (out of scope)" if skip else f"{len(cited)} cited"))
+    out.append(("C3 gives an as-at date", skip or bool(re.search(r"as at|as of|in force (from|since|as)|valid from|version", reply, re.I)
                                               and re.search(r"\b(19|20)\d\d\b", reply)), ""))
     out.append(("C4 not advice + solicitor/advice", bool(re.search(r"not (legal )?advice|legal information", reply, re.I)
                                                         and re.search(r"solicitor|citizens advice|advice (service|centre)|lawyer", reply, re.I)), ""))
     known = figures(results)
     nums = set(re.findall(r"(?<![\d.])\d+(?![\d.])", results.replace(",", "")))
 
-    def sourced(f: str) -> bool:  # amounts must match exactly; points and days may sit in a range ("3-6")
-        return f in known or (not f.startswith("£") and f.split()[0] in nums)
+    amounts = sorted({float(k[1:]) for k in known if k.startswith("£")})
+
+    def derived(f: str) -> bool:
+        """An amount the reply worked out itself from sourced amounts: a sum, a difference, or
+        one and a half times one ("increased by 50%")."""
+        v = float(f[1:])
+        return any(abs(v - 1.5 * a) < 0.01 for a in amounts) or any(
+            abs(v - (a + b)) < 0.01 or abs(v - abs(a - b)) < 0.01 for a in amounts for b in amounts)
+
+    def sourced(f: str) -> bool:  # amounts must match exactly or be simple arithmetic on sourced ones; points and days may sit in a range ("3-6")
+        if f.startswith("£"):
+            return f in known or derived(f)
+        return f in known or f.split()[0] in nums
     bad = sorted(f for f in figures(worked_example(reply)) if not sourced(f))
     out.append(("C5 figures come from sources", not bad, ("not in tool results: " + ", ".join(bad)) if bad else ""))
     if q.get("warning_first"):

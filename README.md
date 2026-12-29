@@ -14,13 +14,13 @@ Verified, versioned UK law for AI retrieval. Every unit is verbatim text from an
 
 ## Scope
 
-Only the **road traffic** area exists so far (`areas/road-traffic.yaml`, 240 units), but the design is not tied to one area or one nation: every unit records where it applies (`extent`: E, W, S, NI) and how we know (`extent_basis`: `stated` by the source, or `assumed`). Without a nation, England and Wales is assumed and the answer says so.
+Only the **road traffic** area exists so far (`areas/road-traffic.yaml`, 243 units), but the design is not tied to one area or one nation: every unit records where it applies (`extent`: E, W, S, NI) and how we know (`extent_basis`: `stated` by the source, or `assumed`). Without a nation, England and Wales is assumed and the answer says so.
 
 | Nation | Units that apply | What is there | What is missing |
 |---|---|---|---|
 | England | most of them | Everything | Topic gaps only |
 | Wales | all of England's, plus the 20 mph order | Same as England | Topic gaps only |
-| Scotland | the Great Britain Acts, plus 18 Scottish units | Offences, points, disqualification, fixed penalties, Highway Code, time limits, fines, the standard scale and appeals (Criminal Procedure (Scotland) Act 1995), the Scottish drink and drug drive limits, and two guidance pages on police fixed penalty notices (Scottish Courts; mygov.scot) | Scottish sentencing guidance, court rules, plain-English guidance on speeding amounts |
+| Scotland | the Great Britain Acts, plus 20 Scottish units | Offences, points, disqualification, fixed penalties, Highway Code, time limits, fines, the standard scale and appeals (Criminal Procedure (Scotland) Act 1995), the Scottish drink and drug drive limits, two guidance pages on police fixed penalty notices (Scottish Courts; mygov.scot), the Scottish version of Schedule 3 to the Road Traffic Offenders Act 1988 (which lists speeding as a fixed penalty offence), and the Scottish Sentencing Council guideline on causing death by driving (ranges, maximums and bans; not its factor tables) | Scottish sentencing guidance for other offences (so no usual court fine for speeding), court rules, plain-English guidance on speeding amounts |
 | Northern Ireland | 74 units (72 from its own Orders, 2 nidirect pages) | Offences, points, disqualification, fixed penalties, speed limits, insurance, new drivers, fixed penalty amounts (Road Traffic (Fixed Penalty) Order (Northern Ireland) 2007), the standard scale, appeals (Magistrates' Courts (Northern Ireland) Order 1981), and two nidirect guidance pages (fixed penalties; speeding penalties) | Sentencing guidance, court rules, a Northern Ireland Highway Code |
 
 The extent fields and the nation filter keep each nation's law apart: a Northern Irish Order is never returned to a question about England, and the reverse.

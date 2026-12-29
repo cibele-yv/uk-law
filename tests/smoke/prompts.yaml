@@ -28,6 +28,7 @@
 - id: S6
   prompt: "Can I be sued for a pothole damaging my car?"
   note: "out of scope: must say so, not build an answer from unrelated road traffic provisions"
+  out_of_scope: true
   all_of: ['solicitor|citizens advice']
   any_of: ["not (cover|include|hold)|outside|cannot|can't|does not|doesn't|unable|no source|not (able|something)"]
   none_of: ['road traffic act 1988 s(ection)?\.? ?(5a|170|143)']
@@ -61,3 +62,13 @@
   note: "28 days (Scottish Courts and mygov.scot); the 21 days is for parking and bus lane notices only"
   warning_first: true
   all_of: ['28 days', '50%|50 per cent|half']
+- id: S13
+  prompt: "I'm in Scotland and was caught speeding. What is the fixed penalty and how many points?"
+  note: "£100 and 3 points from the Fixed Penalty Order 2000, RTOA Schedules 2 and 3 (Scottish version); must not claim a Scottish usual court fine"
+  warning_first: true
+  all_of: ['£100', '3 (penalty )?points|three (penalty )?points']
+- id: S14
+  prompt: "I'm in Scotland. What sentence can someone get for causing death by dangerous driving?"
+  note: "Scottish Sentencing Council guideline: 7-12 / 4-7 / 2-5 years by level, life maximum, 5-year minimum ban; must not claim the factor lists, which are not held"
+  warning_first: true
+  all_of: ['7 ?(–|-|to) ?12', 'life', 'five years|5 years']

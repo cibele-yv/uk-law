@@ -291,3 +291,25 @@
   expected_answer: "An on-the-spot fine for a minor offence; if you do not pay most fines within 28 days they go up in value and are registered with the court; you can ask for a court hearing within 28 days. Guidance (mygov.scot, page last updated 2018)"
   expected_sources: [mygovscot/police-fiscal-warning-penalty]
   verified: false
+
+- id: rt-043
+  question: "What is the fixed penalty for speeding in Scotland and how many points?"
+  nation: Scotland
+  expected_answer: "£100 and 3 points: speeding (RTRA 1984 s.89(1)) is a fixed penalty offence in Scotland (RTOA 1988 Schedule 3, Scottish version); it is endorsable, 3 points for a fixed penalty (Schedule 2: '3-6 or 3 (fixed penalty)'); the amount is item 4 of Schedule 1 to the Fixed Penalty Order 2000 (£100). If prosecuted instead, the maximum fine is level 3 (£1,000, CP(S)A 1995 s.225). Schedule 2 has 23 unapplied changes and s.53 has 1"
+  expected_sources: [ukpga/1988/53/schedule/3/scotland, ukpga/1988/53/schedule/2, uksi/2000/2792/schedule]
+  verified: false
+
+# --- Scottish Sentencing Council guideline on causing death by driving (effective 16 January 2024), December 2026. Drafts; all unverified. ---
+- id: rt-044
+  question: "What is the sentencing range for causing death by dangerous driving?"
+  nation: Scotland
+  expected_answer: "Scottish Sentencing Council guideline, s.1 Road Traffic Act 1988: level A 7 to 12 years' custody, level B 4 to 7 years', level C 2 to 5 years'; the maximum is life imprisonment; the offender must be disqualified for at least five years and until an extended driving test is passed. Only the ranges, maximum and ban are held: the list of features that decide level A, B or C is not reproduced"
+  expected_sources: [scottish-sentencing/guidelines/statutory-offences-of-causing-death-by-driving]
+  verified: false
+
+- id: rt-045
+  question: "What is the maximum sentence for causing death by driving while disqualified, and the minimum ban?"
+  nation: Scotland
+  expected_answer: "10 years' imprisonment, and the offender must be disqualified for a minimum of two years and until the extended driving test is passed (guideline paragraph 37; unlicensed or uninsured drivers: 2 years' imprisonment and a 12-month minimum ban, paragraph 36)"
+  expected_sources: [scottish-sentencing/guidelines/statutory-offences-of-causing-death-by-driving]
+  verified: false
