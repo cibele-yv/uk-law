@@ -92,3 +92,23 @@ Read directly from the four pages; nothing fetched into `data/` yet.
 
 **Decision for the fetcher:** nidirect (2 pages) is worth adding as `guidance` with `extent: [NI]`. For Scotland, the Scottish Courts page is worth adding (28 days, 50% increase) with `extent: [S]`, and the mygov.scot general page with a review flag for its 2018 date. The mygov.scot parking page is not road traffic law proper and is left out.
 
+
+
+## Options 2 and 3 done (2026-12-29)
+
+Four pages fetched with a new fetcher (`tools/fetch/devolved.py`, `tools/normalise/devolved.py`), as `level: guidance`, `binding: guidance`, licence `OGL`:
+
+| Unit | Territory (stated, quoted in `curation/extent.yaml`) | Version date |
+|---|---|---|
+| `nidirect/articles/fixed-penalties-motoring-offences` | NI | 2026-05-14 (page metadata) |
+| `nidirect/articles/speed-limits-and-penalties-breaking-them` | NI | 2026-11-26 (page metadata) |
+| `scotcourts/taking-action/paying-a-fine/police-scotland-fixed-penalty-notices` | S | 2026-12-29: the page shows no date, so this is the retrieval date, and the unit is flagged |
+| `mygovscot/police-fiscal-warning-penalty` | S | 2018-05-04 (page metadata); flagged as old |
+
+- nidirect's robots.txt asks for a crawl delay of 10 seconds, which the fetcher keeps.
+- The 21 vs 28 day point stays as corrected: the Scottish pages say 28 days for police fixed penalty notices; the 21 days on mygov.scot is for parking and bus lane notices, whose page was not fetched.
+- The mygov.scot parking page was left out, as decided.
+- Still no Scottish page states an amount or points for speeding, so the Scottish partial-coverage warning still says the usual fine and the speeding amount cannot be given. The server's warning texts were updated to say which pages are held.
+- Test questions rt-039 to rt-042 and smoke questions S11 and S12 cover the new pages.
+- A side fix: table cells that contained `<br>` kept a raw newline, which split the Markdown row. They are now joined with a space (this also changed four Sentencing Council tables).
+- Still open: option 1 (the Scottish death-by-driving guideline), and the Schedule 2 graduated fixed penalties of the 2007 NI Order.

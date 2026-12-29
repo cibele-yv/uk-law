@@ -262,3 +262,32 @@
   expected_answer: "£1,000 on the standard scale (section 225 of the Criminal Procedure (Scotland) Act 1995)"
   expected_sources: [ukpga/1995/46/section/225]
   verified: false
+
+# --- Plain-English pages for Northern Ireland and Scotland (guidance, not law), December 2026. Drafts; all unverified. ---
+- id: rt-039
+  question: "How long do I have to pay a fixed penalty for a motoring offence?"
+  nation: Northern Ireland
+  expected_answer: "Non-endorsable and endorsable fixed penalties: 21 days. Conditional fixed penalties (for example speeding on camera): 28 days. Guidance (nidirect), not law"
+  expected_sources: [nidirect/articles/fixed-penalties-motoring-offences]
+  verified: false
+
+- id: rt-040
+  question: "I was caught speeding on camera. How much is the penalty and how many points?"
+  nation: Northern Ireland
+  expected_answer: "A conditional offer of £60 and three penalty points, plus a £5 offender levy for people aged 18 and over (nidirect guidance); the £60 matches Schedule 1 item 54 of the 2007 Order"
+  expected_sources: [nidirect/articles/speed-limits-and-penalties-breaking-them, nisr/2007/319/schedule/1]
+  verified: false
+
+- id: rt-041
+  question: "How long do I have to pay a police fixed penalty notice, and what if I do not pay?"
+  nation: Scotland
+  expected_answer: "28 days to pay in full or request a court hearing; if neither, the fine is increased by 50% and registered for enforcement as if imposed by a court (Scottish Courts and Tribunals Service guidance)"
+  expected_sources: [scotcourts/taking-action/paying-a-fine/police-scotland-fixed-penalty-notices]
+  verified: false
+
+- id: rt-042
+  question: "What is a police fixed penalty notice in Scotland, and what if I do not pay it?"
+  nation: Scotland
+  expected_answer: "An on-the-spot fine for a minor offence; if you do not pay most fines within 28 days they go up in value and are registered with the court; you can ask for a court hearing within 28 days. Guidance (mygov.scot, page last updated 2018)"
+  expected_sources: [mygovscot/police-fiscal-warning-penalty]
+  verified: false

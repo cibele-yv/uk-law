@@ -39,3 +39,22 @@
 - id: govuk/drink-drive-limit
   extent: [E, W, S, NI]
   evidence: 'GOV.UK, The drink drive limit: "The legal alcohol limits for drivers in the UK" and "The limits in Scotland are different to the rest of the UK", with a table giving the limits for "England, Wales and Northern Ireland" and for "Scotland"'
+
+# Plain-English pages of the Northern Ireland and Scottish governments and courts. None has a
+# "this page applies to" line; each is about its own nation's police and courts, and the quoted
+# sentence shows which.
+- id: nidirect/articles/fixed-penalties-motoring-offences
+  extent: [NI]
+  evidence: 'nidirect, Fixed Penalties for motoring offences: "The Fixed Penalty Office can only accept payments for tickets issued in Northern Ireland." and "For tickets issued outside of Northern Ireland, you should contact the relevant processing office in the jurisdiction where the ticket was issued."'
+
+- id: nidirect/articles/speed-limits-and-penalties-breaking-them
+  extent: [NI]
+  evidence: 'nidirect, Speed limits and penalties for breaking them: "If you receive a notice you must fill in the appropriate section and return it to the Northern Ireland Road Safety Partnership (NIRSP) within the allotted time." and "Buy the Highway Code for Northern Ireland online"'
+
+- id: scotcourts/taking-action/paying-a-fine/police-scotland-fixed-penalty-notices
+  extent: [S]
+  evidence: 'Scottish Courts and Tribunals Service, Police Scotland Fixed Penalty Notices: "If you request a court hearing, Police Scotland will report the matter to the Procurator Fiscal to consider what action to take."'
+
+- id: mygovscot/police-fiscal-warning-penalty
+  extent: [S]
+  evidence: 'mygov.scot, Police and fiscal warnings, fines and compensation: "Or, they can report the case to the procurator fiscal." and "Check how to pay the fine on the Scottish Courts website."'

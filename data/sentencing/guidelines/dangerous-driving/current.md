@@ -120,11 +120,9 @@ An adjustment from the starting point, upwards or downwards, may be necessary to
 |  | **Culpability** |  |  |
 | --- | --- | --- | --- |
 | **Harm** | **A** | **B** | **C** |
-| **Harm 1** | **Starting point**1 year 6 months’ custody | **Starting point**
-36 weeks’ custody | **Starting point**High level community order |
+| **Harm 1** | **Starting point**1 year 6 months’ custody | **Starting point** 36 weeks’ custody | **Starting point**High level community order |
 | **Category range**1 year – 2 years’ custody | **Category range**High level community order – 1 year 6 months’ custody | **Category range**Medium level community order – 36 weeks’ custody |  |
-| **Harm 2** | **Starting point**36 weeks’ custody | **Starting point**
-High level community order | **Starting point**Medium level community order |
+| **Harm 2** | **Starting point**36 weeks’ custody | **Starting point** High level community order | **Starting point**Medium level community order |
 | **Category range**High level community order – 1 year 6 months’ custody | **Category range**Medium level community order – 36 weeks’ custody | **Category range**Low level community order – High level community order |  |
 
 #### Community orders
