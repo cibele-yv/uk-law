@@ -55,9 +55,20 @@ def _extent(raw: str | None) -> list[str]:
     return [x for x in dict.fromkeys(out) if x]
 
 
+# legislation.gov.uk serves a provision that differs by territory at .../<unit>/scotland (or
+# england+wales); the XML then holds only that version. The suffix is part of our unit ID.
+VARIANTS = {"scotland", "england+wales", "wales", "england"}
+
+
+def _unit_path(uri: str) -> list[str]:
+    """The unit's ID segments without a territory suffix: schedule/3/scotland -> schedule/3."""
+    parts = uri.split("/")
+    return parts[:-1] if len(parts) > 5 and parts[-1] in VARIANTS else parts
+
+
 def _element_id(uri: str) -> str | None:
     """XML id of the unit: section/172 -> 'section-172'; a lone unnumbered schedule -> 'schedule'."""
-    parts = uri.split("/")
+    parts = _unit_path(uri)
     if len(parts) >= 5 and parts[-2] in UNIT_KINDS:
         return f"{parts[-2]}-{parts[-1]}"
     if len(parts) == 4 and parts[-1] in UNIT_KINDS:
@@ -113,7 +124,7 @@ def _unapplied(root: etree._Element, uri: str) -> int:
     effects = [e for e in root.iter(UKM + "UnappliedEffect") if e.get("RequiresApplied") != "false"]
     if not _is_unit(uri):
         return len(effects)  # whole instrument: all of them
-    parts = uri.split("/")
+    parts = _unit_path(uri)
     key = "/".join(parts[-2:]) if _element_id(uri) != parts[-1] else parts[-1] + "/1"
     return sum(1 for e in effects if key in _affected(e.get("AffectedProvisions", "")))
 

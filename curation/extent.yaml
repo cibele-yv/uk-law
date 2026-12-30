@@ -58,3 +58,7 @@
 - id: mygovscot/police-fiscal-warning-penalty
   extent: [S]
   evidence: 'mygov.scot, Police and fiscal warnings, fines and compensation: "Or, they can report the case to the procurator fiscal." and "Check how to pay the fine on the Scottish Courts website."'
+
+- id: scottish-sentencing/guidelines/statutory-offences-of-causing-death-by-driving
+  extent: [S]
+  evidence: 'Scottish Sentencing Council, Statutory offences of causing death by driving, footnote 2 (page 10): "The prescribed limit for driving a motor vehicle in Scotland is 22 ..."; the guideline was approved by the High Court of Justiciary on 31 October 2023 (Council web page).'

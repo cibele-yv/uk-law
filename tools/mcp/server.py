@@ -78,8 +78,11 @@ PARTIAL = {
     "S": (
         "SCOTLAND IS ONLY PARTLY COVERED. Included: the Great Britain road traffic Acts (offences, penalty "
         "points, disqualification, fixed penalties), the Criminal Procedure (Scotland) Act 1995 provisions on "
-        "time limits, fines and appeals, and the Scottish drink and drug drive limits. Not included: Scottish sentencing "
-        "guidance (so no usual fine amounts), Scottish court rules, and plain-English guidance on the amount or "
+        "time limits, fines and appeals, the Scottish drink and drug drive limits, and the Scottish Sentencing "
+        "Council's guideline on causing death by driving (sentencing ranges, maximums and bans; its lists of "
+        "seriousness features and of aggravating and mitigating factors are not included). Not included: Scottish "
+        "sentencing guidance for any other offence (so no usual fine amounts for speeding, no insurance or drink "
+        "driving), Scottish court rules, and plain-English guidance on the amount or "
         "points for speeding or other offences. The only Scottish plain-English pages held are two on police fixed "
         "penalty notices (time to pay and what happens if unpaid); they are guidance, not law."
     ),

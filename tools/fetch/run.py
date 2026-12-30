@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from tools.common.areas import load_units
 from tools.common.paths import raw_dir
 from tools.common.storage import save_version, sha256
-from tools.fetch import devolved, govuk, legislation, sentencing
+from tools.fetch import devolved, govuk, legislation, scottishsc, sentencing
 
 # One entry per source: (module, client class). A module provides
 # handles(uri), canonical(bytes), EXT and SOURCE (publisher, format, licence).
@@ -18,6 +18,7 @@ SOURCES = [
     (govuk, govuk.GovukClient),
     (sentencing, sentencing.SentencingClient),
     (devolved, devolved.DevolvedClient),
+    (scottishsc, scottishsc.ScottishSentencingClient),
 ]
 
 
