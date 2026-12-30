@@ -4,7 +4,7 @@
   question: "How many points before a new driver loses their licence?"
   expected_answer: "6 points within 2 years of passing the test"
   expected_sources: [ukpga/1995/13/section/2, ukpga/1995/13/section/1, ukpga/1995/13/section/3]
-  verified: false   # true once checked against the source text
+  verified: true   # true once checked against the source text
 
 - id: rt-002
   question: "Caught at 41 mph in a 30 zone: how many points?"
@@ -22,7 +22,7 @@
   question: "What is the time limit for a notice of intended prosecution?"
   expected_answer: "14 days from the commission of the offence (unless the person was warned at the time)"
   expected_sources: [ukpga/1988/53/section/1]
-  verified: false
+  verified: true
 
 - id: rt-005
   question: "What is the penalty for not naming the driver?"
@@ -34,7 +34,7 @@
   question: "I missed the fixed penalty deadline and got a summons: what are my options?"
   expected_answer: "An unpaid fixed penalty can be registered for enforcement as a fine (RTOA s.71). A statutory declaration served within 21 days of notice of registration voids the registration if you were not the person given the fixed penalty notice or you requested a hearing in time (RTOA s.72; Criminal Procedure Rules 29.4). If a magistrates' court began to try a summons without you knowing of it, a statutory declaration served within 21 days of when you learnt of it makes the proceedings void (MCA s.14)"
   expected_sources: [ukpga/1988/53/section/72, ukpga/1988/53/section/71, uksi/2025/909/rule/29.4, ukpga/1980/43/section/14]
-  verified: false
+  verified: true
 
 - id: rt-007
   question: "What is the penalty for using a hand-held phone while driving?"
@@ -45,7 +45,7 @@
 - id: rt-008
   question: "I'm receiving a fine of 800 pounds and have been summoned to court for missing the payment deadline of a speeding fine"
   # Draft, not legal advice: written from the sources below, to be checked by a solicitor.
-  expected_answer: "An unpaid fixed penalty can be registered for enforcement as a fine of the fixed penalty plus one-half (RTOA s.55(3), s.71). A statutory declaration served within 21 days of notice of registration voids the registration in the two cases in s.72(2) (Criminal Procedure Rules 29.4). Court fines are set by reference to income (fine bands), and the defendant can apply in writing to the court to vary payment terms or remit the whole or part of a fine (rule 30.5)"
+  expected_answer: "An unpaid fixed penalty can be registered for enforcement as a fine of the fixed penalty plus one-half (RTOA s.55(3), s.71). A statutory declaration served within 21 days of notice of registration voids the registration in the two cases in s.72(2) (Criminal Procedure Rules 29.4). Court fines are set by reference to income (fine bands). The defendant can apply in writing to remit the whole or part of a fine, or, where no collection order is in force, to vary payment terms, explaining what relevant circumstances have not yet been considered (rule 30.5)."
   expected_sources: [ukpga/1988/53/section/55, ukpga/1988/53/section/71, ukpga/1988/53/section/72, uksi/2025/909/rule/29.4, sentencing/supplementary-information/approach-to-fines, uksi/2025/909/rule/30.5]
   verified: false
 
@@ -55,14 +55,14 @@
   # Draft: in Wales the default on restricted roads became 20 mph on 17 Sept 2023; in England it stays 30 mph.
   expected_answer: "20 mph on restricted roads in Wales from 17 September 2023; a road with a system of street lighting (lamps not more than 200 yards apart) is a restricted road, and the general limit in s.81(1) is 30 mph"
   expected_sources: [wsi/2022/800/article/2, wsi/2022/800/article/1, ukpga/1984/27/section/81, ukpga/1984/27/section/82]
-  verified: false
+  verified: true
 
 - id: rt-010
   question: "What is the speed limit on a road with street lights?"
   nation: England
   expected_answer: "30 mph: a road with a system of street lighting (lamps not more than 200 yards apart) is a restricted road (RTRA s.82(1)(a)), and the limit on a restricted road is 30 mph (s.81(1)), unless the traffic authority has directed otherwise (s.82(2))"
   expected_sources: [ukpga/1984/27/section/81, ukpga/1984/27/section/82]
-  verified: false
+  verified: true
 
 - id: rt-011
   question: "Is it illegal to drive with drugs in my body?"
@@ -70,7 +70,7 @@
   # Draft: GOV.UK states the drug-driving law covers England, Scotland and Wales.
   expected_answer: "Yes. Driving or attempting to drive while unfit through drink or drugs is an offence (RTA s.4). Driving with a specified controlled drug above the specified limit is also an offence (s.5A); for Scotland the limits are those specified by the Scottish Ministers in the Drug Driving (Specified Limits) (Scotland) Regulations 2019, regulation 2 (for example delta-9-tetrahydrocannabinol 2 microgrammes per litre of blood). GOV.UK says the law covers England, Scotland and Wales and not Northern Ireland"
   expected_sources: [govuk/drug-driving-law, ukpga/1988/52/section/4, ukpga/1988/52/section/5A, ssi/2019/83/regulation/2]
-  verified: false
+  verified: true
 
 - id: rt-012
   question: "I was caught doing 41 mph in a 30 zone and I've been told I'll be prosecuted. How many points will I get, what fine should I expect, and what happens if I ignore the letter?"
@@ -84,7 +84,7 @@
   question: "What is the fine for driving without insurance?"
   # Draft: the fixed penalty amount is in the Fixed Penalty Order 2000, reached through its link to section 143.
   expected_answer: "£300 fixed penalty (and 6 points); if prosecuted, a fine up to level 5 on the standard scale (unlimited for offences after 13 March 2015), 6 to 8 points, and discretionary disqualification"
-  expected_sources: [ukpga/1988/52/section/143, uksi/2000/2792/schedule, ukpga/1988/53/schedule/2]
+  expected_sources: [ukpga/1988/52/section/143, uksi/2000/2792/schedule, ukpga/1988/53/schedule/2, sentencing/supplementary-information/approach-to-fines]
   verified: false
 
 - id: rt-014
@@ -94,8 +94,8 @@
   # "any other fixed penalty offence involving obligatory endorsement"), so neither wording nor
   # links reach it. The GOV.UK speeding page is returned and gives the £100 figure.
   # Schedule 2 (the court fine) is also not returned: section 89 is found but does not link to it.
-  expected_answer: "£100 fixed penalty; a fine up to level 3 on the standard scale if it goes to court"
-  expected_sources: [ukpga/1984/27/section/89, ukpga/1988/53/schedule/2, uksi/2000/2792/schedule, govuk/speeding-penalties]
+  expected_answer: "£100 fixed penalty; if it goes to court, a fine up to level 3 on the standard scale (the Sentencing Council guideline and GOV.UK give level 4 / £2,500 on a motorway; Schedule 2 as quoted shows level 3 only)"
+  expected_sources: [ukpga/1984/27/section/89, ukpga/1988/53/schedule/2, uksi/2000/2792/schedule, govuk/speeding-penalties, sentencing/guidelines/speeding-revised-2017]
   verified: false
 
 # --- Coverage round, November 2026. Drafts written from the fetched text; all unverified. ---
@@ -104,7 +104,7 @@
   nation: England
   expected_answer: "35 microgrammes of alcohol in 100 millilitres of breath, 80 milligrammes in 100 millilitres of blood, or 107 milligrammes in 100 millilitres of urine"
   expected_sources: [ukpga/1988/52/section/11, govuk/drink-drive-limit]
-  verified: false
+  verified: true
 
 - id: rt-016
   question: "What happens if I drive while I'm banned?"
@@ -122,13 +122,13 @@
   question: "Can I drive my car without an MOT?"
   expected_answer: "Using a vehicle on a road with no test certificate issued within the appropriate period is an offence"
   expected_sources: [ukpga/1988/52/section/47, govuk/getting-an-mot]
-  verified: false
+  verified: true
 
 - id: rt-019
   question: "How do I appeal against a conviction in the magistrates' court?"
   expected_answer: "Appeal to the Crown Court: against conviction or sentence, or against sentence only if you pleaded guilty"
   expected_sources: [ukpga/1980/43/section/108]
-  verified: false
+  verified: true
 
 - id: rt-020
   question: "Can I get my driving ban shortened?"
@@ -140,20 +140,20 @@
   question: "What is the penalty for driving a car that isn't taxed?"
   expected_answer: "Using or keeping an unlicensed vehicle is an offence; the penalty is the greater of level 3 on the standard scale and five times the vehicle excise duty (level 4 in the case in s.29(3A))"
   expected_sources: [ukpga/1994/22/section/29]
-  verified: false
+  verified: true
 
 - id: rt-022
   question: "What are the legal limits for drugs when driving?"
   nation: England
   expected_answer: "Blood limits in microgrammes per litre under regulation 2 (for the s.5A offence): amphetamine 250; benzoylecgonine 50; clonazepam 50; cocaine 10; delta-9-tetrahydrocannabinol 2; diazepam 550; flunitrazepam 300; ketamine 20; lorazepam 100; LSD 1; methadone 500; methylamphetamine 10; MDMA 10; 6-monoacetylmorphine 5; morphine 80; oxazepam 300; temazepam 1000"
   expected_sources: [uksi/2014/2868/regulation/2, ukpga/1988/52/section/5A]
-  verified: false
+  verified: true
 
 - id: rt-023
   question: "The magistrates' court made a mistake in my case. Can it be reopened?"
   expected_answer: "A magistrates' court may vary or rescind a sentence or order, or direct a rehearing, if it is in the interests of justice"
   expected_sources: [ukpga/1980/43/section/142]
-  verified: false
+  verified: true
 
 # --- Northern Ireland (legislation only), November 2026. Drafts from the fetched text; all unverified. ---
 - id: rt-024
@@ -168,7 +168,7 @@
   nation: Northern Ireland
   expected_answer: "Applying for or obtaining a licence, or driving a motor vehicle on a road, while disqualified is an offence"
   expected_sources: [nisi/1981/154/article/168A]
-  verified: false
+  verified: true
 
 - id: rt-026
   question: "How many points before I get banned?"
@@ -182,14 +182,14 @@
   nation: Northern Ireland
   expected_answer: "It is not lawful to use, or cause or permit another to use, a motor vehicle on a road or public place unless insurance or security is in force"
   expected_sources: [nisi/1981/154/article/90]
-  verified: false
+  verified: true
 
 - id: rt-028
   question: "How do I appeal against a conviction in the magistrates' court?"
   nation: Northern Ireland
   expected_answer: "Appeal to the county court: against sentence whether or not you pleaded guilty, and against conviction if you did not plead guilty"
   expected_sources: [nisi/1981/1675/article/140]
-  verified: false
+  verified: true
 
 - id: rt-029
   question: "How is the amount of a fixed penalty decided?"
@@ -203,7 +203,7 @@
   nation: Northern Ireland
   expected_answer: "30 miles per hour on a restricted road (Art 36(1)); the Department may change the limit by order (36(2)) and may disapply it at set times or places (36(3))"
   expected_sources: [nisi/1997/276/article/36]
-  verified: false
+  verified: true
 
 # --- Scotland (legislation only), November 2026. Drafts from the fetched text; all unverified. ---
 - id: rt-031
@@ -211,42 +211,42 @@
   nation: Scotland
   expected_answer: "22 microgrammes of alcohol in 100 millilitres of breath, 50 milligrammes in 100 millilitres of blood, or 67 milligrammes in 100 millilitres of urine"
   expected_sources: [ssi/2014/328/regulation/2]
-  verified: false
+  verified: true
 
 - id: rt-032
   question: "How long do I have to pay a fine and can I pay in instalments?"
   nation: Scotland
   expected_answer: "Unless an exception in s.214(2) applies, the court must allow at least seven days to pay the fine or the first instalment; the court may order payment by instalments (s.214(8)) and may allow further time (s.214(7), (9))"
   expected_sources: [ukpga/1995/46/section/214]
-  verified: false
+  verified: true
 
 - id: rt-033
   question: "How do I appeal a conviction in a Scottish summary case?"
   nation: Scotland
   expected_answer: "An appeal against conviction in summary proceedings lies to the Sheriff Appeal Court with leave (s.175(2)(a)); it is by application for a stated case made within one week of the final determination of the proceedings (s.175(7), s.176(1))"
   expected_sources: [ukpga/1995/46/section/176, ukpga/1995/46/section/175]
-  verified: false
+  verified: true
 
 - id: rt-034
   question: "How long after an offence can the prosecution start?"
   nation: Scotland
   expected_answer: "Proceedings for offences to which section 136 applies must start within six months after the contravention, unless the enactment fixes a different time limit"
   expected_sources: [ukpga/1995/46/section/136]
-  verified: false
+  verified: true
 
 # --- Fine amounts for Scotland and Northern Ireland (from the Orders, not guidance), November 2026. Drafts; all unverified. ---
 - id: rt-035
   question: "What is the fixed penalty for speeding?"
   nation: Northern Ireland
   expected_answer: "£60: Schedule 1 item 54 sets £60 for any other fixed penalty offence involving obligatory endorsement, and the 1997 Offences Order lists Article 43 (contravening speed limit) as a fixed penalty offence"
-  expected_sources: [nisr/2007/319/schedule/1, nisr/1997/369/schedule/1]
+  expected_sources: [nisr/2007/319/schedule/1, nisr/1997/369/schedule/1, nisi/1996/1320/schedule/1]
   verified: false
 
 - id: rt-036
   question: "What is the fixed penalty for careless driving?"
   nation: Northern Ireland
   expected_answer: "£100 (Schedule 1 item 25A: Article 12 of the Road Traffic (Northern Ireland) Order 1995)"
-  expected_sources: [nisr/2007/319/schedule/1]
+  expected_sources: [nisr/2007/319/schedule/1, nisi/1995/2994/article/12]
   verified: false
 
 - id: rt-037
@@ -261,7 +261,7 @@
   nation: Scotland
   expected_answer: "£1,000 on the standard scale (section 225 of the Criminal Procedure (Scotland) Act 1995)"
   expected_sources: [ukpga/1995/46/section/225]
-  verified: false
+  verified: true
 
 # --- Plain-English pages for Northern Ireland and Scotland (guidance, not law), December 2026. Drafts; all unverified. ---
 - id: rt-039
@@ -269,34 +269,34 @@
   nation: Northern Ireland
   expected_answer: "Non-endorsable and endorsable fixed penalties: 21 days. Conditional fixed penalties (for example speeding on camera): 28 days. Guidance (nidirect), not law"
   expected_sources: [nidirect/articles/fixed-penalties-motoring-offences]
-  verified: false
+  verified: true
 
 - id: rt-040
   question: "I was caught speeding on camera. How much is the penalty and how many points?"
   nation: Northern Ireland
   expected_answer: "A conditional offer of £60 and three penalty points, plus a £5 offender levy for people aged 18 and over (nidirect guidance); the £60 matches Schedule 1 item 54 of the 2007 Order"
   expected_sources: [nidirect/articles/speed-limits-and-penalties-breaking-them, nisr/2007/319/schedule/1]
-  verified: false
+  verified: true
 
 - id: rt-041
   question: "How long do I have to pay a police fixed penalty notice, and what if I do not pay?"
   nation: Scotland
   expected_answer: "28 days to pay in full or request a court hearing; if neither, the fine is increased by 50% and registered for enforcement as if imposed by a court (Scottish Courts and Tribunals Service guidance)"
   expected_sources: [scotcourts/taking-action/paying-a-fine/police-scotland-fixed-penalty-notices]
-  verified: false
+  verified: true
 
 - id: rt-042
   question: "What is a police fixed penalty notice in Scotland, and what if I do not pay it?"
   nation: Scotland
   expected_answer: "An on-the-spot fine for a minor offence; if you do not pay most fines within 28 days they go up in value and are registered with the court; you can ask for a court hearing within 28 days. Guidance (mygov.scot, page last updated 2018)"
   expected_sources: [mygovscot/police-fiscal-warning-penalty]
-  verified: false
+  verified: true
 
 - id: rt-043
   question: "What is the fixed penalty for speeding in Scotland and how many points?"
   nation: Scotland
   expected_answer: "£100 and 3 points: speeding (RTRA 1984 s.89(1)) is a fixed penalty offence in Scotland (RTOA 1988 Schedule 3, Scottish version); it is endorsable, 3 points for a fixed penalty (Schedule 2: '3-6 or 3 (fixed penalty)'); the amount is item 4 of Schedule 1 to the Fixed Penalty Order 2000 (£100). If prosecuted instead, the maximum fine is level 3 (£1,000, CP(S)A 1995 s.225). Schedule 2 has 23 unapplied changes and s.53 has 1"
-  expected_sources: [ukpga/1988/53/schedule/3/scotland, ukpga/1988/53/schedule/2, uksi/2000/2792/schedule]
+  expected_sources: [ukpga/1988/53/schedule/3/scotland, ukpga/1988/53/schedule/2, uksi/2000/2792/schedule, ukpga/1995/46/section/225]
   verified: false
 
 # --- Scottish Sentencing Council guideline on causing death by driving (effective 16 January 2024), December 2026. Drafts; all unverified. ---
@@ -305,11 +305,11 @@
   nation: Scotland
   expected_answer: "Scottish Sentencing Council guideline, s.1 Road Traffic Act 1988: level A 7 to 12 years' custody, level B 4 to 7 years', level C 2 to 5 years'; the maximum is life imprisonment; the offender must be disqualified for at least five years and until an extended driving test is passed. Only the ranges, maximum and ban are held: the list of features that decide level A, B or C is not reproduced"
   expected_sources: [scottish-sentencing/guidelines/statutory-offences-of-causing-death-by-driving]
-  verified: false
+  verified: true
 
 - id: rt-045
   question: "What is the maximum sentence for causing death by driving while disqualified, and the minimum ban?"
   nation: Scotland
   expected_answer: "10 years' imprisonment, and the offender must be disqualified for a minimum of two years and until the extended driving test is passed (guideline paragraph 37; unlicensed or uninsured drivers: 2 years' imprisonment and a 12-month minimum ban, paragraph 36)"
   expected_sources: [scottish-sentencing/guidelines/statutory-offences-of-causing-death-by-driving]
-  verified: false
+  verified: true
