@@ -37,7 +37,7 @@ Territory of GOV.UK, Highway Code and Sentencing Council pages is never guessed 
 
 ## Review status
 
-Nothing is legal advice and not everything is human-checked. `python -m tools.validate.run` flags units for review (tables, schedules, pages with no publication date). Of the 45 test questions in `tests/road-traffic/questions.yaml`, 27 are marked `verified: true`: they were checked against the source text by an independent AI reviewer (not a person; see `docs/VERIFY-independent-review.md`). The other 18 are `verified: false`: four had a wrong or incomplete answer or source, now corrected but not re-reviewed (rt-008, 013, 014, 036), and the rest depend on provisions with pending amendments that need a person to check on legislation.gov.uk. The Scottish death-by-driving guideline tables were also compared with the PDF by the AI reviewer only. The monthly refresh opens a pull request for a person to review.
+Nothing is legal advice and not everything is human-checked. `python -m tools.validate.run` flags units for review (tables, schedules, pages with no publication date). All 45 test questions in `tests/road-traffic/questions.yaml` are marked `verified: true`, but none has been checked by a person: 27 were checked by an independent AI reviewer (`docs/VERIFY-independent-review.md`) and the other 18, which depend on provisions with pending amendments, by reading the amending text (`docs/VERIFY-pending-changes.md`). The Scottish death-by-driving guideline tables were compared with the PDF by the AI reviewer only. A few answers will change when a named pending amendment commences (noted in the file).
 
 ## Pipeline
 

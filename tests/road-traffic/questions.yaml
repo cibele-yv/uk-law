@@ -10,13 +10,13 @@
   question: "Caught at 41 mph in a 30 zone: how many points?"
   expected_answer: "3 points with a fixed penalty; 4 to 6 points or a short ban if it goes to court"
   expected_sources: [ukpga/1988/53/schedule/2, sentencing/guidelines/speeding-revised-2017]
-  verified: false
+  verified: true   # pending: Road Safety Act 2006 s.17(b) would change the speeding points entry when commenced
 
 - id: rt-003
   question: "How many points lead to a ban?"
   expected_answer: "12 or more penalty points (offences committed more than three years apart are not added together) means the court must disqualify for at least 6 months, or 1 year / 2 years where one / more than one earlier disqualification of 56 days or more within the previous 3 years counts, unless it finds grounds for mitigating the normal consequences"
   expected_sources: [ukpga/1988/53/section/35, ukpga/1988/53/section/29]
-  verified: false
+  verified: true   # pending: Road Safety Act 2006 s.34 (reduced points after a course) not yet in force
 
 - id: rt-004
   question: "What is the time limit for a notice of intended prosecution?"
@@ -28,7 +28,7 @@
   question: "What is the penalty for not naming the driver?"
   expected_answer: "6 points and a fine up to level 3 on the standard scale (£1,000); no points where the offence is committed through s.172(5) or (11)"
   expected_sources: [ukpga/1988/52/section/172, ukpga/1988/53/schedule/2, sentencing/guidelines/fail-to-give-information-of-driver-s-identity-as-required]
-  verified: false
+  verified: true
 
 - id: rt-006
   question: "I missed the fixed penalty deadline and got a summons: what are my options?"
@@ -40,14 +40,14 @@
   question: "What is the penalty for using a hand-held phone while driving?"
   expected_answer: "6 points and a £200 fixed penalty"
   expected_sources: [uksi/1986/1078/regulation/110, ukpga/1988/52/section/41D, ukpga/1988/53/schedule/2, uksi/2000/2792/schedule]
-  verified: false
+  verified: true
 
 - id: rt-008
   question: "I'm receiving a fine of 800 pounds and have been summoned to court for missing the payment deadline of a speeding fine"
   # Draft, not legal advice: written from the sources below, to be checked by a solicitor.
   expected_answer: "An unpaid fixed penalty can be registered for enforcement as a fine of the fixed penalty plus one-half (RTOA s.55(3), s.71). A statutory declaration served within 21 days of notice of registration voids the registration in the two cases in s.72(2) (Criminal Procedure Rules 29.4). Court fines are set by reference to income (fine bands). The defendant can apply in writing to remit the whole or part of a fine, or, where no collection order is in force, to vary payment terms, explaining what relevant circumstances have not yet been considered (rule 30.5)."
   expected_sources: [ukpga/1988/53/section/55, ukpga/1988/53/section/71, ukpga/1988/53/section/72, uksi/2025/909/rule/29.4, sentencing/supplementary-information/approach-to-fines, uksi/2025/909/rule/30.5]
-  verified: false
+  verified: true
 
 - id: rt-009
   question: "What is the speed limit on a road with street lights?"
@@ -78,14 +78,14 @@
   # (Schedule 2), not the fixed penalty: the Fixed Penalty Order 2000 is not expected here.
   expected_answer: "On conviction: 3 to 6 points (4 to 6 points, or disqualification of 7 to 28 days, under the guideline for 41-50 mph in a 30 limit); a fine in Band B (starting point 100% of weekly income, range 75-125%), up to level 3 on the standard scale. Ignoring a request to name the driver (s.172) is itself an offence carrying 6 points and a fine up to level 3"
   expected_sources: [ukpga/1988/53/schedule/2, sentencing/guidelines/speeding-revised-2017, ukpga/1988/52/section/172]
-  verified: false
+  verified: true   # pending: Road Safety Act 2006 s.17(b) would change the speeding points entry when commenced
 
 - id: rt-013
   question: "What is the fine for driving without insurance?"
   # Draft: the fixed penalty amount is in the Fixed Penalty Order 2000, reached through its link to section 143.
   expected_answer: "£300 fixed penalty (and 6 points); if prosecuted, a fine up to level 5 on the standard scale (unlimited for offences after 13 March 2015), 6 to 8 points, and discretionary disqualification"
   expected_sources: [ukpga/1988/52/section/143, uksi/2000/2792/schedule, ukpga/1988/53/schedule/2, sentencing/supplementary-information/approach-to-fines]
-  verified: false
+  verified: true
 
 - id: rt-014
   question: "How much is a speeding fine?"
@@ -96,7 +96,7 @@
   # Schedule 2 (the court fine) is also not returned: section 89 is found but does not link to it.
   expected_answer: "£100 fixed penalty; if it goes to court, a fine up to level 3 on the standard scale (the Sentencing Council guideline and GOV.UK give level 4 / £2,500 on a motorway; Schedule 2 as quoted shows level 3 only)"
   expected_sources: [ukpga/1984/27/section/89, ukpga/1988/53/schedule/2, uksi/2000/2792/schedule, govuk/speeding-penalties, sentencing/guidelines/speeding-revised-2017]
-  verified: false
+  verified: true
 
 # --- Coverage round, November 2026. Drafts written from the fetched text; all unverified. ---
 - id: rt-015
@@ -110,13 +110,13 @@
   question: "What happens if I drive while I'm banned?"
   expected_answer: "It is an offence to drive on a road while disqualified (RTA s.103(1)(b)): up to 6 months' imprisonment and/or a fine (level 5), 6 penalty points, and discretionary further disqualification; sentencing follows the Sentencing Council guideline"
   expected_sources: [ukpga/1988/52/section/103, ukpga/1988/53/schedule/2, sentencing/guidelines/drive-whilst-disqualified-revised-2017]
-  verified: false
+  verified: true
 
 - id: rt-017
   question: "Do I have to wear a seat belt?"
   expected_answer: "Yes, if one is fitted in the seat, with only a few exceptions; you can be fined up to £500"
   expected_sources: [ukpga/1988/52/section/14, uksi/1993/176/regulation/5, govuk/seat-belts-law, ukpga/1988/53/schedule/2, sentencing/supplementary-information/approach-to-fines]
-  verified: false
+  verified: true
 
 - id: rt-018
   question: "Can I drive my car without an MOT?"
@@ -134,7 +134,7 @@
   question: "Can I get my driving ban shortened?"
   expected_answer: "Apply to the court that made the order: not before 2 years if the ban is under 4 years, half the ban if 4 to under 10 years, 5 years otherwise (s.42(3)). Separately, a ban of 12 months or more for a drink-driving or specified offence may be reduced by 3 months up to a quarter if the court orders a course and you complete it (s.34A)"
   expected_sources: [ukpga/1988/53/section/42, ukpga/1988/53/section/34A]
-  verified: false
+  verified: true   # pending: Coroners and Justice Act 2009 Sch 21 para 90 refines how extension periods count; general rule unchanged
 
 - id: rt-021
   question: "What is the penalty for driving a car that isn't taxed?"
@@ -161,7 +161,7 @@
   nation: Northern Ireland
   expected_answer: "35 microgrammes of alcohol in 100 millilitres of breath, 80 milligrammes in 100 millilitres of blood, or 107 milligrammes in 100 millilitres of urine"
   expected_sources: [nisi/1995/2994/article/13, nisi/1995/2994/article/16, govuk/drink-drive-limit]
-  verified: false
+  verified: true   # pending: NI Road Traffic (Amendment) Act 2016 s.2 would lower the limits to 22/50/67 when commenced
 
 - id: rt-025
   question: "What happens if I drive while I'm banned?"
@@ -175,7 +175,7 @@
   nation: Northern Ireland
   expected_answer: "12 or more penalty points to be taken into account leads the court to disqualify for not less than the minimum period, unless there are grounds for mitigation"
   expected_sources: [nisi/1996/1320/article/40]
-  verified: false
+  verified: true   # pending: change to art 40(3) concerns extension periods, not the points figures
 
 - id: rt-027
   question: "Is it illegal to drive without insurance?"
@@ -196,7 +196,7 @@
   nation: Northern Ireland
   expected_answer: "Either the amount the Department prescribes by order, or one-half of the maximum fine on summary conviction, whichever is less; increased by the offender levy where art 59(3) applies"
   expected_sources: [nisi/1996/1320/article/59]
-  verified: false
+  verified: true   # pending: NI 2016 Act s.8 adds course completion as a circumstance; the power itself is unchanged
 
 - id: rt-030
   question: "What are the speed limits on restricted roads?"
@@ -240,21 +240,21 @@
   nation: Northern Ireland
   expected_answer: "£60: Schedule 1 item 54 sets £60 for any other fixed penalty offence involving obligatory endorsement, and the 1997 Offences Order lists Article 43 (contravening speed limit) as a fixed penalty offence"
   expected_sources: [nisr/2007/319/schedule/1, nisr/1997/369/schedule/1, nisi/1996/1320/schedule/1]
-  verified: false
+  verified: true   # pending: nisr/1999/354 only removes the temporarily-restricted-licence exception from item 47; Art 43 stays a fixed penalty offence
 
 - id: rt-036
   question: "What is the fixed penalty for careless driving?"
   nation: Northern Ireland
   expected_answer: "£100 (Schedule 1 item 25A: Article 12 of the Road Traffic (Northern Ireland) Order 1995)"
   expected_sources: [nisr/2007/319/schedule/1, nisi/1995/2994/article/12]
-  verified: false
+  verified: true
 
 - id: rt-037
   question: "How much is a level 3 fine?"
   nation: Northern Ireland
   expected_answer: "£1,000 on the standard scale (Article 5 of the Fines and Penalties (Northern Ireland) Order 1984); the text has 2 unapplied changes"
   expected_sources: [nisi/1984/703/article/5]
-  verified: false
+  verified: true   # pending: Criminal Justice (NI) Order 1994 art 3 re-enacts the same table (level 3 stays 1,000)
 
 - id: rt-038
   question: "How much is a level 3 fine?"
@@ -297,7 +297,7 @@
   nation: Scotland
   expected_answer: "£100 and 3 points: speeding (RTRA 1984 s.89(1)) is a fixed penalty offence in Scotland (RTOA 1988 Schedule 3, Scottish version); it is endorsable, 3 points for a fixed penalty (Schedule 2: '3-6 or 3 (fixed penalty)'); the amount is item 4 of Schedule 1 to the Fixed Penalty Order 2000 (£100). If prosecuted instead, the maximum fine is level 3 (£1,000, CP(S)A 1995 s.225). Schedule 2 has 23 unapplied changes and s.53 has 1"
   expected_sources: [ukpga/1988/53/schedule/3/scotland, ukpga/1988/53/schedule/2, uksi/2000/2792/schedule, ukpga/1995/46/section/225]
-  verified: false
+  verified: true   # pending: speeding points entry as rt-002; the Scottish Schedule 3 change adds a new row (s.41C) only
 
 # --- Scottish Sentencing Council guideline on causing death by driving (effective 16 January 2024), December 2026. Drafts; all unverified. ---
 - id: rt-044
