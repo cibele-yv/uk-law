@@ -23,8 +23,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/1984/27/section/82/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-20T16:11:01Z'
-  sha256: d4a3289e6ca42fce13ae77af1f66b26caceba3a5fc25b6e71f90959abdb5d869
+  retrieved_at: '2026-12-02T00:35:19Z'
+  sha256: a992386e3883e44de2c7e404697b04e28375c180e3dcf747841f5775e3544d06
   licence: OGL-3.0
 ---
 

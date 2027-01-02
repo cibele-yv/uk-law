@@ -23,12 +23,13 @@ source:
   url: https://www.sentencingcouncil.org.uk/guidelines/drive-whilst-disqualified-revised-2017/
   publisher: Sentencing Council for England and Wales (Crown copyright)
   format: HTML
-  retrieved_at: '2026-11-16T17:19:36Z'
-  sha256: 03298d9c77a67312f70d09991d46d1e069fa7b3b5315ff23f8487f2288746ff6
+  retrieved_at: '2026-12-02T00:51:48Z'
+  sha256: c5224f2d98482bc23b4fbd260eec5d08da57990d725fcd21f1a49f19d6304202
   licence: OGL-3.0
 extent_evidence: Issued by the Sentencing Council for England and Wales (the publisher's own name and remit); the guidelines are for sentencing in courts in England and Wales
 review:
 - table
+- text changed within version 2026-10-05 (snapshots 2026-10-05 -> 2026-10-05)
 ---
 
 Road Traffic Act 1988, s.103
@@ -118,7 +119,7 @@ An adjustment from the starting point, upwards or downwards, may be necessary to
 
 Where immediate custody is being imposed (for this or any other offence sentenced at the same time), to ensure that the offender serves all of the period of disqualification imposed for this offence once released from custody –
 
-3) add a period of disqualification equivalent to half of the custodial sentence imposed. See the guidance on extending disqualification when imposing custody
+3) add a period of disqualification equivalent to one third of the custodial sentence imposed. See the guidance on extending disqualification when imposing custody
 
 **There is no statutory maximum period of disqualification.**
 
@@ -402,7 +403,8 @@ In all cases, the court should consider whether to make compensation and/or othe
 Where the offence has resulted in personal injury, loss or damage the court must give reasons if it decides not to order compensation (Sentencing Code, s.55).
 
 - 
-  - Ancillary orders - Magistrates' Court
+
+- Ancillary orders - Magistrates' Court
 
 ### Step 7 – Reasons
 

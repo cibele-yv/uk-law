@@ -23,8 +23,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/1988/53/schedule/2/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-10T18:47:18Z'
-  sha256: d05cbcb409626439b27776c6bd13915435ef09963cfc93ef409590e356b41f50
+  retrieved_at: '2026-12-02T00:38:54Z'
+  sha256: f8da3426de23424e796187cf7d9179ae7f68ba1345b10c981f9e5d7d4df5f86f
   licence: OGL-3.0
 review:
 - schedule

@@ -21,8 +21,8 @@ source:
   url: https://www.legislation.gov.uk/nisi/1981/154/article/91A/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-17T05:26:25Z'
-  sha256: 7c4665c3010afda6b511aec38cdce6db605bd8cb07c459fbb8e708d419dc877d
+  retrieved_at: '2026-12-02T00:47:50Z'
+  sha256: 54cb31e65fe8a242edc88dbdfb28c50e381444676f8708c6f622a22c88d94dd4
   licence: OGL-3.0
 ---
 

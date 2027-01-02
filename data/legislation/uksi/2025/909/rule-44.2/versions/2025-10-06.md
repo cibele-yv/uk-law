@@ -22,8 +22,8 @@ source:
   url: https://www.legislation.gov.uk/uksi/2025/909/rule/44.2/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-12T21:06:59Z'
-  sha256: 7e0dc3c0ad639894f23da17952b54ecef267be447dd4ac71d2fd95abc0e2d737
+  retrieved_at: '2026-12-02T00:41:50Z'
+  sha256: 89d55bb783ef59172eb96917ac2959b4680afa8abb78413a578cebed49142eaa
   licence: OGL-3.0
 ---
 

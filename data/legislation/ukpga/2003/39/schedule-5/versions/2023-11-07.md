@@ -23,8 +23,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/2003/39/schedule/5/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-12T20:50:22Z'
-  sha256: 7237644a0b93707d19838c481d3e726487a86916319fdd5afeea51e18caf8637
+  retrieved_at: '2026-12-02T00:41:15Z'
+  sha256: 936c56c88ef6aa6dc9d7dcc2a5c8ab7111ffdd3d751bbe525de9c1f4341d8031
   licence: OGL-3.0
 review:
 - schedule

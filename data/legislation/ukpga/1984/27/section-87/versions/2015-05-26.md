@@ -22,8 +22,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/1984/27/section/87/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-10T21:27:51Z'
-  sha256: 6edb890dacf72d0e1f2bc05e2d1fbe5fcc1cdafd8bb6bae8a97367d7cfa8b327
+  retrieved_at: '2026-12-02T00:35:39Z'
+  sha256: 32fd1f8c85f56cc18caa566bd8a643f31df5cd0c0d7c565b9a2c4bf7007f9ab3
   licence: OGL-3.0
 ---
 

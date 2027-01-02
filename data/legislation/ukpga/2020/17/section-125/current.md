@@ -22,8 +22,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/2020/17/section/125/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-10T21:34:38Z'
-  sha256: ad0c54c874ea72bde7cc035597f552123445b7370450b9e6171952e08297f9f4
+  retrieved_at: '2026-12-02T00:39:45Z'
+  sha256: 8236e5c0a8afe6e53da9744adfac90b5f0d2d8a3c691f54f3e95ed3d457adf90
   licence: OGL-3.0
 ---
 

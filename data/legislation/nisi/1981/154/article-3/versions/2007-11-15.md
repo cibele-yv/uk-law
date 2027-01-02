@@ -21,8 +21,8 @@ source:
   url: https://www.legislation.gov.uk/nisi/1981/154/article/3/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-17T05:26:15Z'
-  sha256: f5ef017bef64da9b5165d7add88faf91b5b5180c78bd290a9b6f34e6b919c5ad
+  retrieved_at: '2026-12-02T00:47:40Z'
+  sha256: cfae0a592ee3d281bab4c028aa2b44491d4f8ec14af9251630389d75eafecf32
   licence: OGL-3.0
 ---
 

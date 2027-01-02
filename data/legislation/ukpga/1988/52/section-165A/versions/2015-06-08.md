@@ -23,8 +23,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/1988/52/section/165A/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-16T17:19:26Z'
-  sha256: 9cdc7e9644acfd767ecac9c39703c29337db053d49b5f3ea01d00e6d28cf1540
+  retrieved_at: '2026-12-02T00:42:44Z'
+  sha256: 5e863dfcf3ccf2bc6900844fdcc0a40faa09058d0741f3c488cd9c96fb8f206f
   licence: OGL-3.0
 ---
 

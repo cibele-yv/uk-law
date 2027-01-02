@@ -23,8 +23,8 @@ source:
   url: https://www.legislation.gov.uk/ukpga/1984/27/schedule/6/data.xml
   publisher: legislation.gov.uk
   format: CLML XML
-  retrieved_at: '2026-11-16T17:19:35Z'
-  sha256: ab6d08d517e281bbda79b21d3689d7341157909dad5cd16f80054717d487920c
+  retrieved_at: '2026-12-02T00:43:25Z'
+  sha256: 8d8f24632520dd56223d3fdf7c62b4a23dd101678ddab83d8cc963be203ee787
   licence: OGL-3.0
 review:
 - schedule
